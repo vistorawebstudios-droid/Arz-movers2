@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARZ Movers | Movers and Packers in Dubai and the UAE</title>
+<meta name="description" content="Home, villa and office moving, packing and storage across Dubai and all seven emirates. Instant estimate, free survey, WhatsApp quote.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{--n:#081321;--n2:#102136;--t:#20C6B2;--g:#F4BD57;--w:#F5F7FA;--line:#ffffff1f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:16px/1.65 Manrope,system-ui,sans-serif;background:var(--n);color:var(--w);overflow-x:hidden;padding-bottom:76px}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}h1{font-size:clamp(2.5rem,8vw,5rem)}h2{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:20px}h3{font-size:1.3rem;margin:8px 0}
+a{color:var(--t)}section{padding:64px max(18px,calc((100% - 1120px)/2))}section:nth-of-type(even){background:var(--n2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:6px;border:1px solid var(--g);background:var(--g);color:var(--n);font:800 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.alt{background:transparent;color:var(--w)}.wa{background:var(--t);border-color:var(--t);color:var(--n)}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+header{position:sticky;top:0;z-index:20;background:#081321e8;backdrop-filter:blur(12px);display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line)}
+.logo{font:1.5rem Marcellus,serif;color:var(--w);text-decoration:none}nav{display:flex;gap:4px}nav a{color:var(--w);text-decoration:none;padding:12px;min-height:48px}#menu{display:none}
+@media(max-width:860px){#menu{display:inline-flex}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--n2);flex-direction:column;padding:10px 18px}nav.open{display:flex}}
+#home{padding-top:56px;padding-bottom:0;background:radial-gradient(circle at 80% 20%,#17455a,transparent 55%),var(--n)}#home p{max-width:600px;margin-top:16px;font-size:1.15rem}
+.scene{position:relative;height:190px;margin-top:30px;border-bottom:6px solid #2b3d55;overflow:hidden}
+.truck{position:absolute;bottom:0;left:50%;width:300px;margin-left:-150px;animation:drive 1.8s ease-out,bob 1.2s 1.8s infinite alternate}
+.wheel{transform-box:fill-box;transform-origin:center;animation:spin 1s linear infinite}
+.scene:before{content:"";position:absolute;inset:40px -200px 0 0;background:repeating-linear-gradient(90deg,#16304a 0 34px,transparent 34px 52px,#122840 52px 70px,transparent 70px 100px);clip-path:polygon(0 60%,20% 20%,35% 70%,50% 0,65% 55%,80% 30%,100% 60%,100% 100%,0 100%);animation:city 14s linear infinite}
+@keyframes drive{from{transform:translateX(-120vw)}}@keyframes bob{to{transform:translateY(-2px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes city{to{transform:translateX(200px)}}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{background:#ffffff0a;border:1px solid var(--line);border-radius:14px;padding:20px;transition:transform .25s,border-color .25s}.card:hover,.card:active{transform:perspective(700px) rotateX(4deg) translateY(-4px);border-color:var(--t)}
+.card svg{width:34px;height:34px;stroke:var(--g);fill:none;stroke-width:1.5}.card .btn{margin-top:12px}
+.stat{font:2.6rem Marcellus,serif;color:var(--g);display:block}
+.glass{background:#ffffff0d;border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(10px)}
+label{display:block;font-size:.85rem;font-weight:600}input,select,textarea{width:100%;min-height:48px;margin-top:4px;padding:10px;border-radius:6px;border:1px solid #48607d;background:var(--n);color:var(--w);font:16px Manrope,sans-serif}
+.check{display:flex;align-items:center;gap:8px;min-height:48px}.check input{width:22px;min-height:22px;margin:0}
+.price{font:clamp(1.8rem,7vw,3rem) Marcellus,serif;color:var(--g)}li{margin-left:20px}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left}
+details{border-bottom:1px solid var(--line)}summary{min-height:48px;padding:12px 0;cursor:pointer;font-weight:600}details p{padding-bottom:14px}
+.reveal{opacity:0;transform:translateY(20px);transition:.6s}.reveal.in{opacity:1;transform:none}
+.float{position:fixed;right:12px;z-index:30;box-shadow:0 8px 24px #0008;border-radius:30px}
+#chat{position:fixed;z-index:40;right:10px;bottom:10px;width:min(390px,calc(100% - 20px));height:min(620px,calc(100dvh - 20px));background:var(--n2);border:1px solid var(--t);border-radius:18px;display:flex;flex-direction:column}#chat[hidden]{display:none}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+#log{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}.m{padding:10px 13px;border-radius:14px;max-width:88%;background:var(--n);white-space:pre-line;overflow-wrap:anywhere}.u{align-self:flex-end;background:var(--t);color:var(--n)}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:6px 12px}#chips button{flex:none;min-height:48px;border-radius:24px;border:1px solid var(--t);background:none;color:var(--w);padding:0 14px}
+.typing{animation:blink 1s infinite}@keyframes blink{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#home">ARZ Movers</a><button class="btn alt" id="menu" aria-expanded="false">Menu</button>
+<nav><a href="#services">Services</a><a href="#calculator">Calculator</a><a href="#process">Process</a><a href="#coverage">Coverage</a><a href="#faq">FAQ</a><a href="#quote">Contact</a></nav></header>
+<main>
+<section id="home">
+<h1>Move with Care. Arrive with Ease.</h1>
+<p>Professional home, villa and office moving, packing and relocation services across Dubai and the UAE.</p>
+<div class="row"><a class="btn" href="#quote">Get a Free Quote</a><a class="btn alt" href="#calculator">Calculate Moving Cost</a><a class="btn wa" data-wa="Hi ARZ Movers, I would like a free moving quote.">WhatsApp us</a></div>
+<p>Free survey. Fixed written quote. Goods insured in transit. Materials included.</p>
+<div class="scene" aria-hidden="true"><svg class="truck" viewBox="0 0 300 140"><rect x="5" y="10" width="190" height="100" rx="6" fill="#F5F7FA"/><text x="100" y="70" text-anchor="middle" font-size="26" fill="#081321" font-family="Marcellus,serif">ARZ Movers</text><path d="M20 85h160" stroke="#20C6B2" stroke-width="6"/><path d="M200 40h55l35 38v32h-90z" fill="#20C6B2"/><path d="M212 50h38l24 27h-62z" fill="#102136"/><g class="wheel"><circle cx="60" cy="116" r="21" fill="#050b14" stroke="#F4BD57" stroke-width="5" stroke-dasharray="20 8"/></g><g class="wheel"><circle cx="245" cy="116" r="21" fill="#050b14" stroke="#F4BD57" stroke-width="5" stroke-dasharray="20 8"/></g></svg></div>
+</section>
+<section id="why"><h2>Why choose ARZ Movers?</h2>
+<div class="grid"><p><span class="stat" data-n="2003">2003</span>Moving UAE homes and offices since</p><p><span class="stat" data-n="1000">1000</span>Plus moves completed</p><p><span class="stat" data-n="7">7</span>Emirates covered</p></div>
+<p class="row">ARZ Movers Cargo Packaging L.L.C. Dubai trade licence 941914. Employed, uniformed crews and our own storage facility. <a href="https://moversdubai.ae/license">Verify the licence</a></p></section>
+<section id="services"><h2>Our moving services</h2><div class="grid" id="cards"></div>
+<p class="row">Also available: corporate and staff accommodation moves, piano, fine art, pool table, IT and server, retail and hotel furniture, self storage.</p>
+<div class="row"><a class="btn" href="#quote" data-s="Special item">Ask about a special item</a></div></section>
+<section id="calculator"><h2>Moving price calculator</h2>
+<div class="grid"><form id="calc" class="glass grid" onsubmit="return false">
+<label>Property size<select name="size"></select></label><label>Moving from<select name="from"></select></label><label>Moving to<select name="to"></select></label>
+<label>Highest floor<input name="floor" type="number" min="0" max="80" value="1"></label><label>Lift access<select name="lift"><option value="0">Lift at both addresses</option><option value="1">Lift at one address</option><option value="2">No lift</option></select></label>
+<label>Moving date<input name="date" type="date"></label><div id="extras"></div></form>
+<div class="glass" aria-live="polite"><label>Currency<select id="cur"></select></label><p class="price" id="total"></p><p><b>Estimate only, not a confirmed quotation.</b> Before 5% VAT. Currency conversions are indicative.</p><table id="lines"></table><div class="row"><button class="btn wa" id="send">Send estimate on WhatsApp</button><a class="btn alt" href="#quote">Book a free survey</a></div></div></div></section>
+<section id="process"><h2>How your move works</h2><ol class="grid"><li><h3>Free survey</h3>We visit, or review your photos on WhatsApp.</li><li><h3>Written quote</h3>One itemised price covering crew, vehicle and materials.</li><li><h3>Packing day</h3>Wrapped, boxed and labelled room by room.</li><li><h3>Moving day</h3>The same crew loads, drives and unloads.</li><li><h3>Setup</h3>Furniture rebuilt and packing waste removed.</li></ol>
+<h3>Before and after</h3><div class="row"><button class="btn alt" data-ba="0">Before</button><button class="btn alt" data-ba="1">After</button></div><p class="glass row" id="ba" style="font-size:2rem" aria-live="polite">🛋️ 🛏️ 📚 🍽️ Loose furniture and belongings</p>
+<h3>Professional packing</h3><p>Fragile items are wrapped individually, mattresses and sofas covered, fittings bagged and labelled, and boxes marked by room.</p>
+<table class="row"><tr><th>Included</th><th>Basic moving</th><th>Full packing</th></tr><tr><td>Loading, transport, unloading</td><td>Yes</td><td>Yes</td></tr><tr><td>Box packing of belongings</td><td>You pack</td><td>Our crew</td></tr><tr><td>Unpacking</td><td>No</td><td>On request</td></tr></table>
+<div class="row"><a class="btn" href="#calculator">Compare prices</a></div></section>
+<section id="guide"><h2>Get ready for moving day</h2>
+<p class="glass"><b>Book your lift and permit early.</b> You arrange the move NOC and service lift with building management. We supply the trade licence, crew IDs, vehicle registration and insurance certificate.</p>
+<div id="list"></div><div class="row"><button class="btn" id="dl">Download checklist</button></div>
+<h3>Quote by photo or video</h3><p>Send a slow video of each room, including inside wardrobes and storage, plus photos of heavy or fragile items. Mention floor, lift and parking.</p><div class="row"><a class="btn wa" data-wa="Hi ARZ Movers, I will send photos/video of my items for a quote.">Send photos on WhatsApp</a></div></section>
+<section id="coverage"><h2>All seven emirates</h2><div class="row" id="em"></div><div class="glass row" id="eminfo" aria-live="polite"></div></section>
+<section id="trust"><h2>Reviews, insurance and payment</h2><div class="grid">
+<div class="card"><h3>Customer reviews</h3><p><b>Sample layout, not a real review:</b> “Your customer’s verified feedback appears here.”</p><a class="btn alt" href="https://maps.google.com/?cid=3114554786272827173">Read Google reviews</a></div>
+<div class="card"><h3>Insurance</h3><p>Goods are covered in transit, with the cover level stated on your written quote. Ask for limits, exclusions and the certificate before booking.</p></div>
+<div class="card"><h3>Payment</h3><p>Visa, Mastercard, Apple Pay, Google Pay, bank transfer or cash. Tabby and Tamara instalments, subject to provider approval.</p><a class="btn alt" href="https://moversdubai.ae/pay">Pay online</a></div></div></section>
+<section id="faq"><h2>Frequently asked questions</h2><div id="faqs"></div>
+<details><summary>Terms and conditions (summary)</summary><p><b>Draft for legal review.</b> Website estimates are not offers. The written quote sets price, scope and insurance. Customers arrange building permits and declare valuables. Full terms: <a href="https://moversdubai.ae/terms">official terms</a>.</p></details>
+<details><summary>Privacy policy (summary)</summary><p><b>Draft for legal review.</b> Form details go to WhatsApp only when you press send. Chat history stays in this browser tab; if AI chat is enabled, messages are processed by our AI provider. Do not share ID or card numbers. <a href="https://moversdubai.ae/privacy">Official policy</a>.</p></details></section>
+<section id="quote"><h2>Request your free survey and quote</h2>
+<form id="form" class="glass grid" novalidate>
+<label>Full name *<input name="Name" required autocomplete="name"></label><label>Phone *<input name="Phone" type="tel" required autocomplete="tel"></label><label>Email<input name="Email" type="email" autocomplete="email"></label>
+<label>Service *<select name="Service" required></select></label><label>Property size *<select name="Size" required></select></label><label>Moving from *<input name="From" required></label><label>Moving to *<input name="To" required></label>
+<label>Preferred date<input name="Date" type="date"></label><label>Packing<select name="Packing"><option>Full packing</option><option>Fragile items only</option><option>No packing</option></select></label><label>Additional instructions<textarea name="Notes"></textarea></label>
+<button class="btn wa">Send enquiry on WhatsApp</button><p id="err" role="alert"></p></form>
+<p class="row">Phone <a href="tel:+971563462777">+971 56 346 2777</a> Email <a href="mailto:info@moversdubai.ae">info@moversdubai.ae</a> Open 24 hours, 7 days. Dubai, UAE.</p></section>
+</main>
+<a class="btn float" href="#quote" style="bottom:12px;right:auto;left:12px">Get a Quote</a>
+<a class="btn wa float" style="bottom:72px" data-wa="Hi ARZ Movers, I have a question.">WhatsApp</a>
+<button class="btn float" style="bottom:12px" id="open">Ask ARZ AI</button>
+<div id="chat" role="dialog" aria-label="ARZ AI Moving Assistant" hidden><div class="ch"><div><b>ARZ AI Moving Assistant</b><br><small id="mode"></small></div><button class="btn alt" id="close">Close</button></div><div id="log" aria-live="polite"></div><div id="chips"></div><form id="cf" class="ch"><input id="ci" aria-label="Your message" placeholder="Type your question" maxlength="500"><button class="btn">Send</button></form></div>
+<script>
+/* ===== EDITABLE BUSINESS SETTINGS AND PRICES (AED) ===== */
+const CFG={wa:"971563462777",
+sizes:{"Studio":[600,1200,.6],"1 Bedroom":[900,1800,.8],"2 Bedroom":[1400,2800,1],"3 Bedroom":[2000,4000,1.3],"4 Bedroom Villa":[3500,9000,1.8],"5+ Bedroom Villa":[5000,12000,2.3],"Office":[4000,12000,2],"Single Item":[250,600,.3]},
+areas:{"Dubai Marina":0,"Downtown Dubai":0,"Business Bay":0,"JVC":0,"JLT":0,"Dubai Hills":0,"Arabian Ranches":0,"Palm Jumeirah":0,"Deira":0,"Bur Dubai":0,"Sharjah":250,"Abu Dhabi":700,"Ajman":350,"Ras Al Khaimah":800,"Fujairah":900},
+extras:{"Packing service":350,"Furniture dismantling":150,"Furniture assembly":180,"Storage (1 month)":500,"Cleaning":400,"Heavy items":300,"Unpacking":250},
+floor:30,noLift:250,fx:{AED:1,USD:.2723,EUR:.25,GBP:.215,INR:24}};
+/* ===== CHATBOT BACKEND: your secure proxy URL. NEVER put an API key here. ===== */
+const AI_ENDPOINT="";
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const wa=t=>{const u=`https://wa.me/${CFG.wa}?text=${encodeURIComponent(t)}`;const w=window.open(u,"_blank");if(w)w.opener=null;else location.href=u};
+const opts=(el,a)=>el.innerHTML=a.map(x=>`<option>${x}</option>`).join("");
+const icons={h:"M3 11 12 3l9 8v10H3zM9 21v-7h6v7",b:"M5 21V3h14v18M9 7h2m3 0h1M9 11h2m3 0h1M9 15h2m3 0h1",x:"M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10",t:"M2 6h12v10H2zM14 9h4l4 4v3h-8M6 19a2 2 0 1 0 .1 0M18 19a2 2 0 1 0 .1 0",w:"M14 6a5 5 0 0 0-6 7l-5 5 3 3 5-5a5 5 0 0 0 7-6l-3 3-4-4z"};
+const S=[["Residential Moving","h","Packing, transport and reassembly by one crew."],["Apartment Moving","b","Lift-friendly moves for studios and towers."],["Villa Moving","h","Crew and vehicles sized to multi-room villas."],["Office Relocation","b","Out-of-hours moves for desks, IT and files."],["Commercial Moving","b","Retail and warehouse relocation."],["Packing and Unpacking","x","Materials included, labelled by room."],["Furniture Dismantling and Assembly","w","Beds, wardrobes and desks taken down and rebuilt."],["Furniture Storage","x","Inventoried storage, short or long term."],["UAE Intercity Moving","t","One crew from door to door between emirates."],["Truck with Driver","t","Covered 3-tonne truck with experienced driver."],["Moving Helpers","w","Movers and carpenters by the hour or day."],["Heavy and Fragile Item Moving","x","Protective wrapping and handling for delicate or bulky pieces."],["Furniture Installation","w","Flat-pack, TV mounting and fixtures."],["Loading and Unloading","t","Careful handling into and out of your vehicle."]];
+$("#cards").innerHTML=S.map(([n,i,d])=>`<article class="card reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[i]}"/></svg><h3>${n}</h3><p>${d}</p><a class="btn alt" href="#quote" data-s="${n}">Enquire</a></article>`).join("");
+const F=$("#form"),C=$("#calc");
+opts(F.Service,[...S.map(s=>s[0]),"Special item"]);opts(F.Size,Object.keys(CFG.sizes));opts(C.size,Object.keys(CFG.sizes));opts(C.from,Object.keys(CFG.areas));opts(C.to,Object.keys(CFG.areas));opts($("#cur"),Object.keys(CFG.fx));C.to.value="JVC";
+$("#extras").innerHTML=Object.keys(CFG.extras).map(k=>`<label class="check"><input type="checkbox" value="${k}">${k}</label>`).join("");
+const today=new Date(Date.now()+144e5).toISOString().slice(0,10);C.date.min=F.Date.min=today;
+let summary="",shown=0,raf;
+function calc(){const[lo,hi,m]=CFG.sizes[C.size.value],cur=$("#cur").value,r=CFG.fx[cur],f=n=>cur+" "+Math.round(n*r).toLocaleString("en");
+const L=[["Base move",lo,hi]],add=(n,v,h=v)=>v&&L.push([n,v,h]);
+const a=C.from.value,b=C.to.value,route=a===b?0:Math.max(CFG.areas[a],CFG.areas[b]);add("Route adjustment",route);
+const floor=Math.min(80,Math.max(0,+C.floor.value||0)),lift=+C.lift.value;add("Stairs / limited lift",Math.round(lift*(CFG.noLift/2+(lift>1?floor*CFG.floor:floor*CFG.floor/4))*m));
+const sel=[...$$("#extras input:checked")].map(x=>x.value);sel.forEach(k=>add(k,Math.round(CFG.extras[k]*m)));
+const min=L.reduce((s,x)=>s+x[1],0),max=L.reduce((s,x)=>s+x[2],0);
+$("#lines").innerHTML=L.map(x=>`<tr><td>${x[0]}</td><td>${f(x[1])}${x[2]!==x[1]?" to "+f(x[2]):""}</td></tr>`).join("");
+cancelAnimationFrame(raf);const from=shown,t0=performance.now();const step=t=>{const p=Math.max(0,Math.min(1,(t-t0)/500));shown=from+(min-from)*p;$("#total").textContent=f(shown)+" to "+f(max-min+shown);if(p<1)raf=requestAnimationFrame(step)};step(t0);
+summary=`ARZ Movers estimate request\nSize: ${C.size.value}\nFrom: ${a}\nTo: ${b}\nFloor: ${floor}\nLift: ${C.lift.selectedOptions[0].text}\nDate: ${C.date.value||"Flexible"}\nServices: ${sel.join(", ")||"Moving only"}\nEstimate: ${f(min)} to ${f(max)} before VAT (not a confirmed quote)`}
+C.oninput=$("#cur").onchange=calc;calc();$("#send").onclick=()=>wa(summary);
+F.onsubmit=e=>{e.preventDefault();const bad=[...F.elements].find(x=>x.name&&(!x.checkValidity()||x.required&&!x.value.trim()||x.name==="Phone"&&!/^\+?[\d\s()-]{7,18}$/.test(x.value)));
+$("#err").textContent=bad?`Please check the ${bad.name} field.`:"Opening WhatsApp. Press send there to finish your enquiry.";if(bad)return bad.focus();
+wa("New ARZ Movers enquiry\n"+[...new FormData(F)].filter(x=>x[1]).map(x=>x.join(": ")).join("\n"))};
+document.addEventListener("click",e=>{const t=e.target.closest("[data-wa],[data-s],[data-ba],nav a");if(!t)return;
+if(t.dataset.wa){e.preventDefault();wa(t.dataset.wa)}if(t.dataset.s){F.Service.value=t.dataset.s;$("#quote").scrollIntoView()}
+if(t.dataset.ba)$("#ba").textContent=+t.dataset.ba?"📦 🚚 ✅ Wrapped, labelled, delivered and rebuilt":"🛋️ 🛏️ 📚 🍽️ Loose furniture and belongings";
+if(t.closest("nav"))$("nav").classList.remove("open")});
+$$("[data-wa]").forEach(a=>{a.href="#";});
+$("#menu").onclick=e=>e.target.setAttribute("aria-expanded",$("nav").classList.toggle("open"));
+const todo=["Book building NOC and service lift","Declutter and donate","Set aside passports, valuables and medicines","Label boxes by room","Defrost fridge and freezer","Arrange DEWA and internet transfer","Photograph meter readings","Check every room before leaving"];
+$("#list").innerHTML=todo.map(x=>`<label class="check"><input type="checkbox">${x}</label>`).join("");
+$("#dl").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["ARZ Movers moving checklist\n\n[ ] "+todo.join("\n[ ] ")],{type:"text/plain"}));a.download="arz-moving-checklist.txt";a.click()};
+const E={"Dubai":"Marina, Downtown, JVC, villas and offices.","Abu Dhabi":"Intercity home and office moves, plus storage.","Sharjah":"Daily moves to and from Dubai.","Ajman":"Homes and businesses.","Umm Al Quwain":"Ask for a route-specific quote.","Ras Al Khaimah":"Usually planned as a day move.","Fujairah":"East coast moves with distance quoted upfront."};
+$("#em").innerHTML=Object.keys(E).map(k=>`<button class="btn alt">${k}</button>`).join("");
+function emirate(k){$("#eminfo").innerHTML=`<div><h3>${k}</h3><p>${E[k]}</p></div>`;$$("#em button").forEach(b=>{b.setAttribute("aria-pressed",b.textContent===k);b.classList.toggle("wa",b.textContent===k)})}
+$("#em").onclick=e=>e.target.matches("button")&&emirate(e.target.textContent);emirate("Dubai");
+const Q=[[/cost|price|much|rate|calculat/i,"How much does moving cost?","Studios typically cost AED 600 to 1,200 and 1 bedrooms AED 900 to 1,800, before VAT. The calculator adds route, access and extras to give an estimate. A free survey confirms the price."],[/pack|box|wrap/i,"Do you provide packing?","Yes. Full or partial packing and unpacking, with materials listed in your written quote."],[/emirate|abu|sharjah|ajman|fujairah|khaimah|quwain/i,"Do you move between emirates?","Yes, we cover all seven emirates."],[/survey|visit/i,"Can I get a free survey?","Yes, at your home or office, or by photos and video on WhatsApp."],[/office|commercial/i,"I need an office relocation.","We move offices out of hours, label desks and handle IT. Around two weeks’ notice is comfortable."],[/storage|store/i,"Do you offer storage?","Yes, inventoried furniture storage, short or long term."],[/furniture|assembl|dismant/i,"Can you assemble furniture?","Yes, we dismantle, wrap, move and rebuild furniture."],[/insur|damage/i,"Are my goods insured?","Goods are covered in transit. Check the limit and exclusions on your written quote."],[/lift|noc|permit/i,"Who books the lift?","You arrange the lift and NOC with building management. We supply our documents."],[/process|how.*work|step/i,"How does a move work?","Survey, written quote, packing, moving, then setup."],[/notice|same day|weekend/i,"How much notice do you need?","3 to 5 days for homes, about 2 weeks for offices. Same-day depends on availability. Weekends are fine."],[/which service|help me choose/i,"Which service do I need?","Full home: Residential, Apartment or Villa Moving. One item or just a vehicle: Truck with Driver. Tap “Get a quote in chat” and I will collect your details."]];
+$("#faqs").innerHTML=Q.map(q=>`<details><summary>${q[1]}</summary><p>${q[2]}</p></details>`).join("");
+const steps=[["Name","What is your name?"],["Phone","What phone number should we use?"],["Service","Which service do you need? (home, villa, office, single item)"],["Size","What is the property size?"],["From","Where are you moving from?"],["To","Where are you moving to?"],["Date","What is your preferred moving date?"],["Packing","Do you need packing?"]];
+let hist=[],step=-1,lead={};
+const save=()=>{try{sessionStorage.arz=JSON.stringify(hist)}catch{}};
+function bubble(role,text){const d=document.createElement("div");d.className="m"+(role==="user"?" u":"");d.textContent=text;$("#log").append(d);$("#log").scrollTop=1e6;return d}
+const say=(role,content)=>{hist.push({role,content});bubble(role,content);save()};
+function chips(a){$("#chips").innerHTML="";a.forEach(t=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>ask(t);$("#chips").append(b)})}
+const main=["Get a quote in chat","WhatsApp a person",...Q.slice(0,5).map(q=>q[1]),"I want to move my apartment."];
+let busy=false;
+async function ask(t){if(busy)return;if(t==="WhatsApp a person")return wa("Hi ARZ Movers, I would like to speak to a team member.");
+if(t==="Send my enquiry")return wa("New ARZ Movers chat enquiry\n"+Object.entries(lead).map(x=>x.join(": ")).join("\n"));
+say("user",t);
+if(t==="Cancel"){step=-1;say("assistant","Enquiry cancelled. What else can I help with?");return chips(main)}
+if(step>=0){lead[steps[step][0]]=t;step++}
+else if(/quote|enquir|book|want to move/i.test(t)){step=0;lead={}}
+if(step>=0){if(step<steps.length){say("assistant",steps[step][1]);return chips(step===7?["Full packing","Fragile only","No packing","Cancel"]:["Cancel"])}
+step=-1;say("assistant","Thank you. Review your details above, then send them on WhatsApp.");return chips(["Send my enquiry",...main])}
+busy=true;const w=bubble("assistant","ARZ is typing…");w.classList.add("typing");let a="";
+if(AI_ENDPOINT){try{const r=await fetch(AI_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist.slice(-12)}),signal:AbortSignal.timeout(20000)});if(r.ok)a=(await r.json()).reply}catch{}}
+else await new Promise(r=>setTimeout(r,500));
+if(!a)a=(AI_ENDPOINT?"Advanced AI is unavailable right now. ":"")+(Q.find(q=>q[0].test(t))?.[2]||"I don’t have an answer for that. Please tap “WhatsApp a person”.");
+w.remove();busy=false;say("assistant",a);chips(main)}
+$("#mode").textContent=AI_ENDPOINT?"AI assistant. Confirm prices with our team.":"FAQ mode. Advanced AI is unavailable.";
+try{hist=JSON.parse(sessionStorage.arz||"[]")}catch{}
+hist.forEach(x=>bubble(x.role,x.content));if(!hist.length)say("assistant","Welcome to ARZ Movers. I can answer questions or collect your details for a quote. Where are you moving from and to?");chips(main);
+$("#open").onclick=()=>{$("#chat").hidden=false;$("#ci").focus()};$("#close").onclick=()=>{$("#chat").hidden=true;$("#open").focus()};
+$("#cf").onsubmit=e=>{e.preventDefault();const v=$("#ci").value.trim();if(v&&!busy){$("#ci").value="";ask(v)}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const t=e.target;t.classList.add("in");
+const n=+t.dataset.n;if(n&&!matchMedia("(prefers-reduced-motion:reduce)").matches){let i=0;const id=setInterval(()=>{t.textContent=Math.round(n*++i/30);if(i>=30)clearInterval(id)},30)}}));
+$$("h2").forEach(h=>h.classList.add("reveal"));$$(".reveal,[data-n]").forEach(x=>io.observe(x));
+</script>
+</body>
+</html>
